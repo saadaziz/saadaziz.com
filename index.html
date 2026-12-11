@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#1a1a2e">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Saad Aziz | Professional Website</title>
+    <style id="ai-solutions-styles">
+        /* Homepage-only service showcase; existing shared stylesheet stays unchanged. */
+        #ai-solutions { padding: 5rem 0; background: radial-gradient(ellipse at 80% 12%, rgba(123,104,238,.13), transparent 55%), rgba(15,19,37,.32); }
+        #ai-solutions .ai-kicker { color: #c4b5fd; font-size:.75rem; letter-spacing:.15em; text-transform:uppercase; font-weight:700; margin-bottom:.75rem; }
+        #ai-solutions .ai-intro { display:grid; grid-template-columns:1.06fr 1fr; gap:2.5rem; align-items:center; }
+        #ai-solutions h2 { font-size:clamp(2rem,3.4vw,3rem); line-height:1.13; letter-spacing:-.035em; margin:0 0 1rem; }
+        #ai-solutions h2 span { color:#b5a3ff; }
+        #ai-solutions .ai-lead { color:#ded9eb; font-size:1.05rem; line-height:1.7; max-width:580px; }
+        #ai-solutions .ai-actions { display:flex; gap:.8rem; flex-wrap:wrap; margin:1.35rem 0 1rem; }
+        #ai-solutions .ai-actions .btn { padding:.72rem 1.25rem; font-size:.92rem; }
+        #ai-solutions .ai-note { font-size:.8rem; color:#c4bdd7; line-height:1.55; }
+        #ai-solutions .ai-panel { border:1px solid #ffffff23; background:linear-gradient(145deg,#26243b,#1b2034); border-radius:16px; padding:1.3rem; min-width:0; box-shadow:0 14px 35px #09091a22; }
+        #ai-solutions .ai-demo-head { display:flex; align-items:center; gap:.7rem; padding-bottom:.9rem; border-bottom:1px solid #ffffff18; }
+        #ai-solutions .ai-avatar { display:grid; place-items:center; flex:0 0 38px; height:38px; border-radius:10px; background:#514477; color:#efe9ff; }
+        #ai-solutions .ai-demo-head strong { display:block; font-size:.94rem; }
+        #ai-solutions .ai-demo-head small { display:block; color:#c6bddc; font-size:.75rem; }
+        #ai-solutions .ai-demo-label { margin-left:auto; font-size:.66rem; text-transform:uppercase; color:#d0c5ed; letter-spacing:.07em; }
+        #ai-solutions .ai-question { margin:1rem 0 .8rem auto; padding:.7rem .9rem; width:fit-content; max-width:95%; border-radius:12px 12px 3px 12px; background:#50416b; color:#fff; font-size:.88rem; }
+        #ai-solutions .ai-answer { padding:.9rem; border-radius:3px 12px 12px 12px; border:1px solid #ffffff18; background:#14192a; color:#e0dfea; font-size:.85rem; }
+        #ai-solutions .ai-answer strong { color:#f1effa; }
+        #ai-solutions .ai-answer ol { margin:.5rem 0 .7rem 1.1rem; }
+        #ai-solutions .ai-answer li { padding:.16rem 0; }
+        #ai-solutions .ai-sources { display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.65rem; }
+        #ai-solutions .ai-sources span { font-size:.69rem; color:#d5c9ff; border:1px solid #a78bfa42; border-radius:5px; padding:.2rem .45rem; }
+        #ai-solutions .ai-caption { margin-top:.75rem; color:#bcb5ce; font-size:.73rem; }
+        #ai-solutions .ai-divider-title { margin:2.6rem 0 1rem; font-size:1.25rem; font-weight:700; letter-spacing:-.02em; }
+        #ai-solutions .ai-cases { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.85rem; }
+        #ai-solutions .ai-case { border:1px solid #ffffff1c; border-radius:12px; padding:1.1rem; background:#191d302e; min-width:0; }
+        #ai-solutions .ai-case svg { color:#c4b5fd; display:block; margin-bottom:.65rem; }
+        #ai-solutions .ai-case h3 { font-size:.99rem; line-height:1.35; margin-bottom:.4rem; }
+        #ai-solutions .ai-case p { font-size:.84rem; color:#c9c4d9; line-height:1.55; }
+        #ai-solutions .ai-process { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.9rem; }
+        #ai-solutions .ai-step { border-top:2px solid #8c77d5; padding:.85rem 0 0; }
+        #ai-solutions .ai-step span { font-size:.72rem; color:#b9a5ff; font-weight:700; letter-spacing:.09em; }
+        #ai-solutions .ai-step h3 { font-size:1rem; margin:.3rem 0; }
+        #ai-solutions .ai-step p { font-size:.84rem; color:#d0cade; line-height:1.6; }
+        #ai-solutions .ai-proof { margin-top:1.8rem; display:grid; grid-template-columns:1fr auto; gap:1rem; align-items:center; padding:1.2rem 1.35rem; border:1px solid #a78bfa45; border-radius:12px; background:#322a493d; }
+        #ai-solutions .ai-proof h3 { font-size:1rem; margin-bottom:.35rem; }
+        #ai-solutions .ai-proof p { font-size:.86rem; color:#d0cade; }
+        #ai-solutions .ai-proof a { color:#d6caff; font-size:.87rem; text-underline-offset:3px; font-weight:600; }
+        #ai-solutions .ai-trust { margin-top:1.2rem; font-size:.82rem; color:#c4bdd7; line-height:1.6; }
+        #ai-solutions .ai-trust strong { color:#e7e0f5; }
+        @media (min-width:1051px) { #header .nav-links { gap:clamp(.75rem,1.5vw,1.5rem); margin-right:0; } #header .logo { font-size:clamp(1.2rem,2vw,1.8rem); } }
+        @media (min-width:769px) and (max-width:1050px) { #header .nav-links { position:fixed; left:-100%; top:5rem; flex-direction:column; background-color:var(--blue-accent); width:100%; text-align:center; transition:.3s; padding:2rem 0; gap:1.5rem; box-shadow:0 10px 27px #0003; } #header .nav-links.active { left:0; } #header .mobile-menu { display:block; } }
+        @media(max-width:900px) { #ai-solutions .ai-intro { grid-template-columns:1fr; gap:1.6rem; } #ai-solutions .ai-cases { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        @media(max-width:520px) { #ai-solutions { padding:3.5rem 0; } #ai-solutions .ai-cases { gap:.65rem; } #ai-solutions .ai-case { padding:.85rem; } #ai-solutions .ai-process, #ai-solutions .ai-proof { grid-template-columns:1fr; } #ai-solutions .ai-demo-label { font-size:.57rem; } #ai-solutions .ai-panel { padding:1rem; } #ai-solutions .ai-actions .btn { flex:1 1 auto; } #header .logo { font-size:clamp(.95rem,4.1vw,1.35rem); } }
+    </style>
+</head>
+
+<body>
+    <input type="hidden" id="build-version" value="v1.1.3 – August 2, 2026, 11:39 AM PT">
+
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">SAAD AZIZ - AI ENGINEERING</div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#ai-solutions">AI Solutions</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="demo.html">Demo</a></li>
+                    <li><a href="trading.html">Trading</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Engineer • <span style="color: var(--accent);"> Team builder</span></h1>
+                <p>I turn complexity into clarity: crafting code, mentoring teams, and delivering solutions that matter.
+                </p>
+                <div class="hero-actions">
+                    <a href="#ai-solutions" class="btn btn-secondary">Custom AI Solutions</a>
+                    <a href="#contact" class="btn">Contact me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ai-solutions" class="section" aria-labelledby="ai-solutions-title">
+        <div class="container">
+            <div class="ai-intro">
+                <div>
+                    <p class="ai-kicker">Custom AI engineering · Business solutions</p>
+                    <h2 id="ai-solutions-title">Your organization's knowledge.<br><span>Your own AI assistant.</span></h2>
+                    <p class="ai-lead">I design and build custom AI chatbots that turn your organization's documents, data and expertise into a conversational knowledge platform. Instead of a generic chatbot, give your team or customers an assistant grounded in the information that matters to your business.</p>
+                    <div class="ai-actions">
+                        <a href="#contact" class="btn">Discuss your AI project</a>
+                        <a href="#ai-use-cases" class="btn btn-secondary">Explore use cases</a>
+                    </div>
+                    <p class="ai-note">Custom-built for your organization — from discovery and knowledge integration to application development, evaluation and ongoing improvement.</p>
+                </div>
+                <div class="ai-panel" aria-label="Illustrative custom knowledge assistant conversation">
+                    <div class="ai-demo-head">
+                        <div class="ai-avatar"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 7V3M9 12h.01M15 12h.01M9 16h6"/></svg></div>
+                        <div><strong>Company Knowledge Assistant</strong><small>Example: employee operations</small></div>
+                        <span class="ai-demo-label">Illustrative</span>
+                    </div>
+                    <div class="ai-question">How do I request access to our internal systems?</div>
+                    <div class="ai-answer"><strong>Here's the process in the example IT access guide:</strong>
+                        <ol><li>Submit an access request through the service desk.</li><li>Specify the application and business purpose.</li><li>Obtain manager approval before provisioning.</li></ol>
+                        For elevated access, follow the additional security review in the access policy.
+                        <div class="ai-sources"><span>IT Access Guide · example</span><span>Security Policy · example</span></div>
+                    </div>
+                    <p class="ai-caption">Illustrative conversation using fictional documents. Not a connected chatbot or client deployment.</p>
+                </div>
+            </div>
+            <h3 class="ai-divider-title" id="ai-use-cases">Where a custom assistant can help</h3>
+            <div class="ai-cases">
+                    <article class="ai-case"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3zM4 16h15M8 8h7M8 11h5"/></svg><h3>Internal knowledge assistants</h3><p>Give employees a conversational way to find approved policies, procedures, onboarding resources and internal expertise.</p></article>
+                    <article class="ai-case"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13a9 9 0 0 1 18 0M3 13v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2ZM21 13v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2ZM17 19v1h-5"/></svg><h3>Customer & product support</h3><p>Help customers navigate product documentation, common questions and troubleshooting guidance, with escalation when needed.</p></article>
+                    <article class="ai-case"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6M22 9v7"/></svg><h3>Training & expert guidance</h3><p>Turn curated training materials and subject-matter expertise into a role-specific assistant that supports learning at the point of need.</p></article>
+                    <article class="ai-case"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM7 9l3 3-3 3M13 15h4"/></svg><h3>Operations & technical teams</h3><p>Make runbooks, process documentation and operational knowledge easier to search, understand and apply in day-to-day work.</p></article>
+            </div>
+            <h3 class="ai-divider-title">From your data to a usable AI application</h3>
+            <div class="ai-process">
+                <article class="ai-step"><span>01 / DISCOVER</span><h3>Understand your business</h3><p>Identify high-value questions, intended users, approved knowledge sources, access requirements and measurable success criteria.</p></article>
+                <article class="ai-step"><span>02 / ENGINEER</span><h3>Build your knowledge assistant</h3><p>Prepare and index selected content, integrate retrieval-augmented generation (RAG), and tailor the conversation and application to your workflow.</p></article>
+                <article class="ai-step"><span>03 / VALIDATE &amp; DELIVER</span><h3>Evaluate, deploy and improve</h3><p>Test answer quality, grounding, permissions and failure behavior; deploy to an agreed environment and establish an update and monitoring plan.</p></article>
+            </div>
+            <div class="ai-proof">
+                <div><p class="ai-kicker" style="margin-bottom:.35rem">Built example · CareerGPT</p><h3>One domain-specific assistant. A reusable engineering approach.</h3><p>CareerGPT applies AI to career guidance for technology professionals. It illustrates how a conversational application can be tailored to a particular domain, with dedicated knowledge and workflows. The same approach can be adapted to your organization's needs.</p></div>
+                <a href="#app">Learn about CareerGPT ↓</a>
+            </div>
+            <p class="ai-trust"><strong>Designed around your requirements:</strong> source-grounded answers, citations where supported, access controls, data handling and human escalation are scoped to each project. Sensitive information should only be used in an approved environment. Custom knowledge grounding does not require training a foundation model from scratch.</p>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-content fade-in">
+                    <h3>AI Engineer • Technical & Product Leader</h3>
+                    <p>I’m an engineer with 15+ years of experience building and scaling products, bridging the gap
+                        between software development, product strategy, and team leadership. Passionate about
+                        <strong>CI/CD, DevOps practices, and Observability</strong>, I focus on creating systems that
+                        empower teams to ship faster and with confidence.
+                    </p>
+                    <p>
+                        Recently, I’ve expanded into
+                        <strong>AI and LLM engineering</strong> — building Retrieval-Augmented Generation (RAG)
+                        pipelines, fine-tuning models, and integrating generative AI into business workflows to minimize
+                        adoption friction and deliver measurable operational impact.
+                    </p>
+                    <p>When I’m not at work, I’m exploring the <strong>Pacific
+                            Northwest trails and coastlines with my dogs</strong> — finding inspiration for the next
+                        challenge, both in tech and in life.</p>
+                    <a href="/resume.html" class="btn">View My Resume</a>
+                </div>
+                <div class="fade-in">
+                    <img src="https://aurorahours.com/images/saad-aziz-profile-photo.jpeg"
+                        alt="Resume website - profile photo" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="section" style="background-color: rgba(22, 33, 62, 0.3);">
+        <div class="container">
+            <h2 class="section-title fade-in">My <span>Qualifications</span></h2>
+            <div class="resume-grid">
+                <div class="resume-card fade-in">
+                    <h3>Education</h3>
+                    <div>
+                        <h4 class="degree-title"></h4>Bachelor of Science - Computer Science <span class="grad-year">•
+                            2007</span></h4>
+                        <p class="institution">Portland State University – Portland, OR</p>
+                        <p>Specialized in software engineering, algorithms, and systems programming.
+                            Senior capstone included developing a <strong>dynamic screen reader and accessibility
+                                toolkit</strong>
+                            for visually impaired users, integrating real‑time UI parsing, adaptive text‑to‑speech,
+                            and a distributed <strong>REST API</strong> for cross‑platform accessibility support.
+                        </p>
+                    </div>
+
+                </div>
+                <div class="resume-card fade-in">
+                    <h3>Experience Highlights</h3>
+                    <div>
+                        <h4>Engineering Leader / Principal Engineer</h4>
+                        <p>15+ years building scalable SaaS platforms, mentoring teams, and driving cloud migrations</p>
+                    </div>
+                    <div>
+                        <h4>Full-Stack Developer</h4>
+                        <p>Expert in modern frameworks; Quick learner; delivered high-impact enterprise apps</p>
+                    </div>
+                </div>
+
+                <div class="resume-card fade-in">
+                    <h3>Skills</h3>
+                    <div>
+                        <span class="tag">C# / .NET (ASP.NET, WPF)</span>
+                        <span class="tag">Java (Spring Boot)</span>
+                        <span class="tag">Python / Node.js / TypeScript</span>
+                        <span class="tag">Ember.js / Angular</span>
+                        <span class="tag">MS SQL Server / MySQL / DynamoDB / MongoDB</span>
+                        <span class="tag">Microservices / REST APIs</span>
+                        <span class="tag">AWS / Azure Cloud</span>
+                        <span class="tag">CI/CD (TeamCity, Jenkins, GitHub Actions)</span>
+                        <span class="tag">IAM / OAuth 2.0 / JWT</span>
+                        <span class="tag">RSA Cryptography / mTLS / OpenSSL</span>
+                        <span class="tag">AI/ML (TensorFlow, NLP, Prompt Engineering, API Integration)</span>
+                    </div>
+                </div>
+                <div class="resume-card fade-in">
+                    <h3>Soft & Transferable Skills</h3>
+                    <div>
+                        <span class="tag">Cross-Functional Leadership</span>
+                        <span class="tag">Strategic Planning</span>
+                        <span class="tag">Stakeholder Communication</span>
+                        <span class="tag">Agile Project Management</span>
+                        <span class="tag">Product Roadmapping</span>
+                        <span class="tag">Risk Mitigation & Issue Resolution</span>
+                        <span class="tag">Mentorship & Team Development</span>
+                        <span class="tag">Process Optimization</span>
+                        <span class="tag">Customer-Centric Mindset</span>
+                        <span class="tag">Data-Driven Decision Making</span>
+                        <span class="tag">Change Management</span>
+                        <span class="tag">Conflict Resolution</span>
+                    </div>
+                </div>
+
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="/resume.html" class="btn">View Full Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Introducing <span>CareerGPT</span></h2>
+            <div class="app-preview">
+                <!-- Content -->
+                <div class="app-content fade-in">
+                    <h3>AI-Powered Career Insights for Developers & Tech Professionals</h3>
+                    <p>
+                        CareerGPT helps you analyze your current role, skills, and market trends using AI/ML
+                        (NLP + prompt engineering) to provide clear recommendations on growth paths,
+                        salary trends, and emerging opportunities.
+                    </p>
+
+                    <div class="app-features">
+                        <!-- Feature 1 -->
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <!-- Icon: Document/analysis -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Personalized AI Analysis</h4>
+                                <p>Enter your role to see how AI predicts risk, opportunities, and skill gaps in your
+                                    field.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <!-- Icon: Insight -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Market & Salary Forecasts</h4>
+                                <p>Leverage real-time labor trends to see where your role is headed and what skills pay
+                                    most.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <!-- Icon: Growth/learning -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Actionable Growth Paths</h4>
+                                <p>Get curated recommendations — certifications, tech stacks, and roles to future‑proof
+                                    your career.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="demo.html" class="btn" style="margin-top: 2rem;">Access protected demo</a>
+                </div>
+
+                <!-- Image -->
+                <div class="fade-in">
+                    <img src="https://aurorahours.com/images/saad-aziz-profile-demo.png" alt="CareerGPT App Preview"
+                        class="app-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section" style="background-color: rgba(22, 33, 62, 0.3);">
+        <div class="container">
+            <h2 class="section-title fade-in">My <span>Projects</span></h2>
+            <div class="projects-grid">
+
+                <!-- Flagship project: Quantitative Trading & Machine Learning Platform -->
+                <div id="quant-research" class="project-card fade-in" style="margin-bottom: 2rem; border: 1px solid rgba(167,139,250,0.35);">
+                    <div style="padding:1.5rem;background:linear-gradient(120deg,#16213e,#301b3f);">
+                        <div style="font-size:0.78rem;letter-spacing:0.12em;color:#c4b5fd;font-weight:700;">FLAGSHIP RESEARCH PROJECT</div>
+                        <div style="font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2;font-weight:700;color:#72dfbd;margin:0.5rem 0;">Systematic research. Reproducible engineering.</div>
+                        <div style="font-size:0.9rem;color:#c4b8d7;">Machine learning &middot; Statistical modeling &middot; Software engineering</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Quantitative Trading &amp; Machine Learning Platform</h3>
+                        <p>My flagship proprietary research platform explores how market observations can be formalized as systematic, testable hypotheses using statistical modeling and software engineering.</p>
+                        <p style="font-size:0.9rem;">Explore the high-level engineering approach and research philosophy.</p>
+                        <div>
+                            <span class="tag">Python</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Quantitative Research</span>
+                            <span class="tag">Pine Script</span>
+                            <span class="tag">Data Engineering</span>
+                        </div>
+                        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;margin-top:1rem;">
+                            <a href="trading.html" class="btn">Explore Trading Research</a>
+                            <a href="resume.html#quanttradingengine" class="btn btn-secondary">Technical Overview</a>
+                            <span style="color:#c2ad61;font-size:0.9rem;"><i class="fas fa-lock" aria-hidden="true"></i> Proprietary Source</span>
+                        </div>
+                        <p style="font-size:0.78rem;margin:1rem 0 0;">Detailed research, strategy implementations and performance evidence remain confidential.</p>
+                    </div>
+                </div>
+
+                <!-- Project 1: CareerGPT Backend -->
+                <div class="project-card fade-in">
+                    <img src="https://placehold.co/400x200/3c2a21/f0f0f0?text=CareerGPT+Backend" alt="CareerGPT Backend"
+                        class="project-img">
+                    <div class="project-content">
+                        <h3>CareerGPT Backend</h3>
+                        <p>Python, FastAPI-powered backend hosted on Linux, bridging AI-driven career insights with
+                            secure, modular architecture and real-time monitoring and observability.</p>
+                        <div>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">OpenAI API</span>
+                            <span class="tag">DomainRacer</span>
+                        </div>
+                        <a href="https://aurorahours.com/careergpt_dev" target="_blank" class="btn"
+                            style="margin-top: 1rem;">View Live</a>
+                        <a href="https://github.com/saadaziz/careergpt-backend" target="_blank" class="btn"
+                            style="margin-top: 1rem;">View Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 2: dev.saadaziz.com -->
+                <div class="project-card fade-in">
+                    <img src="https://placehold.co/400x200/3c2a21/f0f0f0?text=Sandbox" alt="Developer Sandbox"
+                        class="project-img">
+                    <div class="project-content">
+                        <h3>⛱️Developer Sandbox (dev.saadaziz.com)</h3>
+                        <p>Experimental portfolio and UI playground for testing future site enhancements.</p>
+                        <div>
+                            <span class="tag">CI/CD</span>
+                            <span class="tag">DevOps</span>
+                        </div>
+                        <a href="https://dev.saadaziz.com" target="_blank" class="btn" style="margin-top: 1rem;">View
+                            Live</a>
+                        <a href="https://github.com/saadaziz/dev.saadaziz.com" target="_blank" class="btn"
+                            style="margin-top: 1rem;">View Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Gas Station Valuation & Acquisition Engine -->
+                <div class="project-card fade-in">
+                    <img src="https://placehold.co/400x200/3c2a21/f0f0f0?text=Acquisition+Engine"
+                        alt="Gas Station Valuation & Acquisition Engine" class="project-img">
+                    <div class="project-content">
+                        <h3>Gas Station Valuation & Acquisition Engine</h3>
+                        <p>
+                            Proprietary, production-grade system for automated deal sourcing, data extraction, and
+                            LLM-driven valuation of gas stations and c-stores.<br>
+                        </p>
+                        <div>
+                            <span class="tag">Python</span>
+                            <span class="tag">Data Engineering</span>
+                            <span class="tag">Web Scraping</span>
+                            <span class="tag">OpenAI API</span>
+                        </div>
+                        <span class="btn disabled" style="margin-top: 1rem; opacity: 0.7; cursor: not-allowed;">Private
+                            Source</span>
+                        <a href="resume.html#gasstationengine" class="btn" style="margin-top:0.5em;">View details in
+                            resume</a>
+                        <div style="margin-top: 0.5rem; font-size: 0.97rem; color: #c2ad61;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Get In <span>Touch</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <h3>Contact Information</h3>
+
+                    <p class="contact-detail" style="margin-top: 2rem;">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </span>
+                        <a class="contact-value" href="mailto:hiresaad@gmail.com">hiresaad@gmail.com</a>
+                    </p>
+
+                    <p class="contact-detail">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 1 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </span>
+                        <a class="contact-value" href="tel:+15037041506">+1 (503) 704-1506</a>
+                    </p>
+
+                    <p class="contact-detail">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </span>
+                        <span class="contact-value">Portland, Oregon, USA</span>
+                    </p>
+
+                    <div class="social-links" aria-label="Professional profile">
+                        <a href="https://www.linkedin.com/in/saadaziz/" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="Saad Aziz on LinkedIn" title="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form fade-in">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm" action="https://formspree.io/f/mgoggvpv" method="POST" novalidate>
+                        <input type="text" name="_gotcha" class="contact-honeypot" tabindex="-1"
+                            autocomplete="off" aria-hidden="true">
+                        <input type="hidden" name="_subject" value="New message from saadaziz.com">
+
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" autocomplete="name"
+                                maxlength="100" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" autocomplete="email"
+                                maxlength="254" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" maxlength="150"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" class="form-control" minlength="10"
+                                maxlength="5000" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">
+                            <span class="contact-submit-label">Send Message</span>
+                        </button>
+                    </form>
+
+                    <div id="formStatus" role="status" aria-live="polite" aria-atomic="true"></div>
+                    <p class="contact-fallback">
+                        Prefer email? Write directly to
+                        <a href="mailto:hiresaad@gmail.com">hiresaad@gmail.com</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#ai-solutions">AI Solutions</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="demo.html">Demo</a></li>
+                <li><a href="trading.html">Trading</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <p class="copyright">© <span id="year">2025</span> Saad Aziz. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Scroll animations
+        window.addEventListener('scroll', () => {
+            // Header scroll effect
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+
+            // Fade-in effect for elements
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+        });
+
+        // Trigger scroll once to show initial elements on page load
+        window.dispatchEvent(new Event('scroll'));
+
+        // Update year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const headerHeight = document.getElementById('header').offsetHeight;
+                    const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Contact Form Submission
+        const contactForm = document.getElementById('contactForm');
+        const formStatus = document.getElementById('formStatus');
+
+        if (contactForm && formStatus) {
+            const submitButton = contactForm.querySelector('button[type="submit"]');
+            const submitLabel = submitButton?.querySelector('.contact-submit-label');
+            const defaultSubmitText = submitLabel?.textContent || 'Send Message';
+
+            contactForm.addEventListener('submit', async function (event) {
+                event.preventDefault();
+
+                if (!contactForm.checkValidity()) {
+                    contactForm.reportValidity();
+                    return;
+                }
+
+                formStatus.textContent = 'Sending your message…';
+                formStatus.className = 'sending';
+
+                if (submitButton) {
+                    submitButton.disabled = true;
+                    submitButton.setAttribute('aria-busy', 'true');
+                }
+                if (submitLabel) {
+                    submitLabel.textContent = 'Sending…';
+                }
+
+                try {
+                    const response = await fetch(contactForm.action, {
+                        method: 'POST',
+                        body: new FormData(contactForm),
+                        headers: { 'Accept': 'application/json' }
+                    });
+
+                    let responseData = null;
+                    const responseType = response.headers.get('content-type') || '';
+                    if (responseType.includes('application/json')) {
+                        responseData = await response.json();
+                    }
+
+                    if (!response.ok) {
+                        const details = Array.isArray(responseData?.errors)
+                            ? responseData.errors.map(error => error.message).join(', ')
+                            : null;
+                        throw new Error(details || `Contact service returned HTTP ${response.status}.`);
+                    }
+
+                    formStatus.textContent = 'Message sent successfully. I will reply as soon as possible.';
+                    formStatus.className = 'success';
+                    contactForm.reset();
+                } catch (error) {
+                    formStatus.innerHTML =
+                        'The contact service is temporarily unavailable. Please email ' +
+                        '<a href="mailto:hiresaad@gmail.com">hiresaad@gmail.com</a> directly.';
+                    formStatus.className = 'error';
+                    console.error('Contact form submission failed', error);
+                } finally {
+                    if (submitButton) {
+                        submitButton.disabled = false;
+                        submitButton.removeAttribute('aria-busy');
+                    }
+                    if (submitLabel) {
+                        submitLabel.textContent = defaultSubmitText;
+                    }
+                }
+            });
+        }
+        // === Build Version Display for dev or local (file://) ===
+        document.addEventListener('DOMContentLoaded', () => {
+            const version = document.getElementById('build-version')?.value;
+
+            const isDev = window.location.hostname.startsWith("dev.");
+            const isLocal = window.location.protocol === "file:"; // detect file://
+
+            if (version && (isDev || isLocal)) {
+                const footer = document.createElement("div");
+                footer.style.cssText = "font-size:12px; color:gray; text-align:center; margin-top:10px;";
+                footer.textContent = `Build: ${version}`;
+                document.body.appendChild(footer);
+            }
+        });
+
+    </script>
+</body>
+
+</html>
